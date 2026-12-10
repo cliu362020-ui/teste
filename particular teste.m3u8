@@ -1,0 +1,13 @@
+#EXTM3U
+#PLAYLIST:particular teste
+# Built with the CODECS.COM Playlist Builder
+
+#EXTINF:-1 group-title="musica",sertanejo
+https://youtu.be/D6If6XBGEbQ?si=jvqM0feKbJZKt1ok
+
+#EXTINF:-1 group-title="musica",sertanejo 2
+https://youtu.be/6dvnn13OFjU?si=5OFzsPxf85RYinyw
+
+#EXTINF:-1 group-title="musica",sertanejo 3
+https://youtu.be/aV0oWCf1nYE?si=SJ6cWuuxsjfEFLEW
+
